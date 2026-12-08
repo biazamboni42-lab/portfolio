@@ -69,7 +69,6 @@ portfolio-bia/
 ## Acesso ao projeto
 
 **GitHub:** https://github.com/biazamboni42-lab
-
 ## Considerações finais
 
 O desenvolvimento deste portfólio foi uma oportunidade de colocar em prática os conhecimentos adquiridos durante o curso, explorando recursos de HTML, CSS e JavaScript.
@@ -78,3 +77,4 @@ O desenvolvimento deste portfólio foi uma oportunidade de colocar em prática o
 **Desenvolvido por:** Beatriz Zamboni  
 **Curso:** Desenvolvimento de Sistemas — SENAI  
 **Ano:** 2026
+https://portfolio-biaz.netlify.app
